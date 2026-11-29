@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-11-29T16:32:29Z",
+ "built_utc": "2026-11-29T22:17:34Z",
  "nodes": [
   {
    "id": "weather",
@@ -113,8 +113,8 @@
     "at": "2026-11-29T14:28:45Z",
     "head": "cec9f22e97a9"
    },
-   "beat": "2026-11-29T14:28:46Z",
-   "touched": "2026-11-29T14:28:46Z"
+   "beat": "2026-11-29T22:07:36Z",
+   "touched": "2026-11-29T22:07:36Z"
   },
   {
    "id": "windgrid",
@@ -335,6 +335,13 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-11-29T22:07:36Z",
+   "node": "prices",
+   "kind": "check",
+   "text": "Watchdog: anchor and chain checked",
+   "url": "https://github.com/kvantixtech/energy-price-archive/actions/runs/46315980949"
+  },
   {
    "t": "2026-11-29T16:28:50Z",
    "node": "co2",
@@ -957,13 +964,6 @@
    "kind": "check",
    "text": "Watchdog: anchor and chain checked",
    "url": "https://github.com/kvantixtech/energy-price-archive/actions/runs/44412714844"
-  },
-  {
-   "t": "2026-11-18T16:42:02Z",
-   "node": "co2",
-   "kind": "check",
-   "text": "Watchdog: anchor and chain checked",
-   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/44350218050"
   }
  ]
 }
