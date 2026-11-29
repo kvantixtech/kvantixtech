@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-11-29T14:32:30Z",
+ "built_utc": "2026-11-29T16:32:29Z",
  "nodes": [
   {
    "id": "weather",
@@ -39,8 +39,8 @@
     "at": "2026-11-29T04:19:51Z",
     "head": "1b05fbf3e7bc"
    },
-   "beat": "2026-11-29T04:19:52Z",
-   "touched": "2026-11-29T04:19:52Z"
+   "beat": "2026-11-29T16:28:18Z",
+   "touched": "2026-11-29T16:28:18Z"
   },
   {
    "id": "co2",
@@ -78,8 +78,8 @@
     "at": "2026-11-29T04:30:21Z",
     "head": "4b06bc2851ba"
    },
-   "beat": "2026-11-29T04:30:22Z",
-   "touched": "2026-11-29T04:30:22Z"
+   "beat": "2026-11-29T16:28:50Z",
+   "touched": "2026-11-29T16:28:50Z"
   },
   {
    "id": "prices",
@@ -335,6 +335,20 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-11-29T16:28:50Z",
+   "node": "co2",
+   "kind": "check",
+   "text": "Watchdog: anchor and chain checked",
+   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/46284223684"
+  },
+  {
+   "t": "2026-11-29T16:28:18Z",
+   "node": "weather",
+   "kind": "check",
+   "text": "Watchdog: anchor, chain and code version checked",
+   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/46284176105"
+  },
   {
    "t": "2026-11-29T14:30:21Z",
    "node": "tools",
@@ -950,20 +964,6 @@
    "kind": "check",
    "text": "Watchdog: anchor and chain checked",
    "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/44350218050"
-  },
-  {
-   "t": "2026-11-18T16:41:15Z",
-   "node": "weather",
-   "kind": "check",
-   "text": "Watchdog: anchor, chain and code version checked",
-   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/44350064644"
-  },
-  {
-   "t": "2026-11-18T14:31:20Z",
-   "node": "prices",
-   "kind": "seal",
-   "text": "Day 50 sealed: 100 price-list checks locked, chain intact",
-   "url": "https://github.com/kvantixtech/energy-price-archive/commit/b5e93204a85680fd32ddd2d7f4d4e1dcda6c5f72"
   }
  ]
 }
