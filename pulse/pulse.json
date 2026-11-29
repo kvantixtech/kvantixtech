@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-11-29T04:32:34Z",
+ "built_utc": "2026-11-29T14:32:30Z",
  "nodes": [
   {
    "id": "weather",
@@ -96,11 +96,11 @@
    "chain_ok": true,
    "counters": [
     [
-     "120",
+     "122",
      "price-list checks locked"
     ],
     [
-     "60",
+     "61",
      "days running"
     ]
    ],
@@ -109,12 +109,12 @@
     "unit": "price-list checks a day"
    },
    "anchor": {
-    "date": "2026-11-28",
-    "at": "2026-11-28T14:31:35Z",
-    "head": "77759eb4511c"
+    "date": "2026-11-29",
+    "at": "2026-11-29T14:28:45Z",
+    "head": "cec9f22e97a9"
    },
-   "beat": "2026-11-28T22:07:03Z",
-   "touched": "2026-11-28T22:07:03Z"
+   "beat": "2026-11-29T14:28:46Z",
+   "touched": "2026-11-29T14:28:46Z"
   },
   {
    "id": "windgrid",
@@ -277,8 +277,8 @@
      "nothing you type is stored"
     ]
    ],
-   "beat": "2026-11-28T14:28:45Z",
-   "touched": "2026-11-28T14:28:45Z"
+   "beat": "2026-11-29T14:30:21Z",
+   "touched": "2026-11-29T14:30:21Z"
   }
  ],
  "edges": [
@@ -335,6 +335,27 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-11-29T14:30:21Z",
+   "node": "tools",
+   "kind": "check",
+   "text": "Published reports compared byte for byte with the live files",
+   "url": "https://github.com/kvantixtech/kvantix-reports/actions/runs/46273158811"
+  },
+  {
+   "t": "2026-11-29T14:28:46Z",
+   "node": "prices",
+   "kind": "seal",
+   "text": "Day 61 sealed: 122 price-list checks locked, chain intact",
+   "url": "https://github.com/kvantixtech/energy-price-archive/commit/cfa0ac584b44e2bdc8dee7c91218c47214056146"
+  },
+  {
+   "t": "2026-11-29T14:21:36Z",
+   "node": "tools",
+   "kind": "check",
+   "text": "Served sealing script compared byte for byte with the code",
+   "url": "https://github.com/kvantixtech/lock-your-prediction/actions/runs/46272368503"
+  },
   {
    "t": "2026-11-29T04:30:22Z",
    "node": "co2",
@@ -943,27 +964,6 @@
    "kind": "seal",
    "text": "Day 50 sealed: 100 price-list checks locked, chain intact",
    "url": "https://github.com/kvantixtech/energy-price-archive/commit/b5e93204a85680fd32ddd2d7f4d4e1dcda6c5f72"
-  },
-  {
-   "t": "2026-11-18T14:30:30Z",
-   "node": "tools",
-   "kind": "check",
-   "text": "Published reports compared byte for byte with the live files",
-   "url": "https://github.com/kvantixtech/kvantix-reports/actions/runs/44324917920"
-  },
-  {
-   "t": "2026-11-18T14:12:14Z",
-   "node": "tools",
-   "kind": "check",
-   "text": "Served sealing script compared byte for byte with the code",
-   "url": "https://github.com/kvantixtech/lock-your-prediction/actions/runs/44321651828"
-  },
-  {
-   "t": "2026-11-18T04:29:00Z",
-   "node": "co2",
-   "kind": "seal",
-   "text": "Day 50 sealed: 1,324 CO₂ forecasts locked, chain intact",
-   "url": "https://github.com/kvantixtech/energinet-forecasts/commit/3e906d1a0299706607eb319adcf62cd8ce14451b"
   }
  ]
 }
