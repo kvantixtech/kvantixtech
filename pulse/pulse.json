@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-01T14:32:21Z",
+ "built_utc": "2026-12-02T00:02:15Z",
  "nodes": [
   {
    "id": "weather",
@@ -277,8 +277,8 @@
      "nothing you type is stored"
     ]
    ],
-   "beat": "2026-11-30T17:22:27Z",
-   "touched": "2026-11-30T17:22:27Z"
+   "beat": "2026-12-01T23:58:24Z",
+   "touched": "2026-12-01T23:58:24Z"
   }
  ],
  "edges": [
@@ -335,6 +335,13 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-01T23:58:24Z",
+   "node": "tools",
+   "kind": "check",
+   "text": "Served sealing script compared byte for byte with the code",
+   "url": "https://github.com/kvantixtech/lock-your-prediction/actions/runs/46774684393"
+  },
   {
    "t": "2026-12-01T14:31:00Z",
    "node": "prices",
@@ -957,13 +964,6 @@
    "kind": "seal",
    "text": "Day 52 sealed: 104 price-list checks locked, chain intact",
    "url": "https://github.com/kvantixtech/energy-price-archive/commit/6cbc4511b6da9d07fc552c99ea0fd17a9f01d548"
-  },
-  {
-   "t": "2026-11-20T14:19:09Z",
-   "node": "tools",
-   "kind": "check",
-   "text": "Published reports compared byte for byte with the live files",
-   "url": "https://github.com/kvantixtech/kvantix-reports/actions/runs/44752259055"
   }
  ]
 }
