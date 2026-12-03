@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-03T05:32:26Z",
+ "built_utc": "2026-12-03T09:32:40Z",
  "nodes": [
   {
    "id": "weather",
@@ -39,8 +39,8 @@
     "at": "2026-12-03T04:20:23Z",
     "head": "b137e16d3708"
    },
-   "beat": "2026-12-03T04:20:24Z",
-   "touched": "2026-12-03T04:20:24Z"
+   "beat": "2026-12-03T09:22:00Z",
+   "touched": "2026-12-03T09:22:00Z"
   },
   {
    "id": "co2",
@@ -78,8 +78,8 @@
     "at": "2026-12-03T04:28:23Z",
     "head": "79d94c7d7bea"
    },
-   "beat": "2026-12-03T04:28:25Z",
-   "touched": "2026-12-03T04:28:25Z"
+   "beat": "2026-12-03T09:23:15Z",
+   "touched": "2026-12-03T09:23:15Z"
   },
   {
    "id": "prices",
@@ -335,6 +335,20 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-03T09:23:15Z",
+   "node": "co2",
+   "kind": "check",
+   "text": "Watchdog: anchor and chain checked",
+   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/47075473241"
+  },
+  {
+   "t": "2026-12-03T09:22:00Z",
+   "node": "weather",
+   "kind": "check",
+   "text": "Watchdog: anchor, chain and code version checked",
+   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/47075249779"
+  },
   {
    "t": "2026-12-03T05:31:35Z",
    "node": "tools",
@@ -950,20 +964,6 @@
    "kind": "seal",
    "text": "Day 54 sealed: 1,432 CO₂ forecasts locked, chain intact",
    "url": "https://github.com/kvantixtech/energinet-forecasts/commit/3d2c99649ab8ca49c99acade9825fd9ca2fd2697"
-  },
-  {
-   "t": "2026-11-22T04:19:28Z",
-   "node": "weather",
-   "kind": "seal",
-   "text": "Day 56 sealed: 4,475 forecast downloads locked, chain intact",
-   "url": "https://github.com/kvantixtech/weather-forecast-test/commit/bb1534843d63a890855f6eb0cd3dce91ef29e79c"
-  },
-  {
-   "t": "2026-11-21T20:52:34Z",
-   "node": "prices",
-   "kind": "check",
-   "text": "Watchdog: anchor and chain checked",
-   "url": "https://github.com/kvantixtech/energy-price-archive/actions/runs/44948553671"
   }
  ]
 }
