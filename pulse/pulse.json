@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-03T04:32:27Z",
+ "built_utc": "2026-12-03T05:17:29Z",
  "nodes": [
   {
    "id": "weather",
@@ -277,8 +277,8 @@
      "nothing you type is stored"
     ]
    ],
-   "beat": "2026-12-02T00:16:15Z",
-   "touched": "2026-12-02T00:16:15Z"
+   "beat": "2026-12-03T05:11:25Z",
+   "touched": "2026-12-03T05:11:25Z"
   }
  ],
  "edges": [
@@ -335,6 +335,13 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-03T05:11:25Z",
+   "node": "tools",
+   "kind": "check",
+   "text": "Served sealing script compared byte for byte with the code",
+   "url": "https://github.com/kvantixtech/lock-your-prediction/actions/runs/47040725819"
+  },
   {
    "t": "2026-12-03T04:28:25Z",
    "node": "co2",
@@ -957,13 +964,6 @@
    "kind": "check",
    "text": "Watchdog: anchor and chain checked",
    "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/44919914946"
-  },
-  {
-   "t": "2026-11-21T15:33:07Z",
-   "node": "weather",
-   "kind": "check",
-   "text": "Watchdog: anchor, chain and code version checked",
-   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/44919767767"
   }
  ]
 }
