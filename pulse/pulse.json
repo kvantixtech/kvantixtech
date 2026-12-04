@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-04T15:17:52Z",
+ "built_utc": "2026-12-04T16:32:30Z",
  "nodes": [
   {
    "id": "weather",
@@ -39,8 +39,8 @@
     "at": "2026-12-04T04:20:10Z",
     "head": "47af79357715"
    },
-   "beat": "2026-12-04T04:20:12Z",
-   "touched": "2026-12-04T04:20:12Z"
+   "beat": "2026-12-04T16:20:37Z",
+   "touched": "2026-12-04T16:20:37Z"
   },
   {
    "id": "co2",
@@ -78,8 +78,8 @@
     "at": "2026-12-04T04:31:20Z",
     "head": "c3324028276a"
    },
-   "beat": "2026-12-04T04:31:22Z",
-   "touched": "2026-12-04T04:31:22Z"
+   "beat": "2026-12-04T16:22:14Z",
+   "touched": "2026-12-04T16:22:14Z"
   },
   {
    "id": "prices",
@@ -335,6 +335,20 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-04T16:22:14Z",
+   "node": "co2",
+   "kind": "check",
+   "text": "Watchdog: anchor and chain checked",
+   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/47375123411"
+  },
+  {
+   "t": "2026-12-04T16:20:37Z",
+   "node": "weather",
+   "kind": "check",
+   "text": "Watchdog: anchor, chain and code version checked",
+   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/47374814737"
+  },
   {
    "t": "2026-12-04T15:03:42Z",
    "node": "experts",
@@ -950,20 +964,6 @@
    "kind": "check",
    "text": "Served sealing script compared byte for byte with the code",
    "url": "https://github.com/kvantixtech/lock-your-prediction/actions/runs/45212743160"
-  },
-  {
-   "t": "2026-11-23T14:31:52Z",
-   "node": "prices",
-   "kind": "seal",
-   "text": "Day 55 sealed: 110 price-list checks locked, chain intact",
-   "url": "https://github.com/kvantixtech/energy-price-archive/commit/3fc6c36f49b121bbc8057344eac9bb5d6112fcac"
-  },
-  {
-   "t": "2026-11-23T04:27:59Z",
-   "node": "co2",
-   "kind": "seal",
-   "text": "Day 55 sealed: 1,459 CO₂ forecasts locked, chain intact",
-   "url": "https://github.com/kvantixtech/energinet-forecasts/commit/daae401b8041e2b270565df490bd60d58a57d140"
   }
  ]
 }
