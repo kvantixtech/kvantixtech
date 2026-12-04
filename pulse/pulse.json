@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-04T14:32:57Z",
+ "built_utc": "2026-12-04T15:17:52Z",
  "nodes": [
   {
    "id": "weather",
@@ -199,8 +199,8 @@
      "outcomes from Statistics Denmark"
     ]
    ],
-   "beat": "2026-11-30T17:28:21Z",
-   "touched": "2026-11-30T17:28:21Z"
+   "beat": "2026-12-04T15:03:42Z",
+   "touched": "2026-12-04T15:03:42Z"
   },
   {
    "id": "wastewater",
@@ -335,6 +335,13 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-04T15:03:42Z",
+   "node": "experts",
+   "kind": "check",
+   "text": "Outcomes compared again with Statistics Denmark (monthly drift check)",
+   "url": "https://github.com/kvantixtech/expert-forecasts/commit/fa3cba95dd10c09cb8ce0186ca6deb4969a388f7"
+  },
   {
    "t": "2026-12-04T14:30:25Z",
    "node": "prices",
@@ -957,13 +964,6 @@
    "kind": "seal",
    "text": "Day 55 sealed: 1,459 CO₂ forecasts locked, chain intact",
    "url": "https://github.com/kvantixtech/energinet-forecasts/commit/daae401b8041e2b270565df490bd60d58a57d140"
-  },
-  {
-   "t": "2026-11-23T04:20:39Z",
-   "node": "weather",
-   "kind": "seal",
-   "text": "Day 57 sealed: 4,553 forecast downloads locked, chain intact",
-   "url": "https://github.com/kvantixtech/weather-forecast-test/commit/e1b322dad9254a96e021cf508019da5772da5f60"
   }
  ]
 }
