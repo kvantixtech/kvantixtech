@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-07T17:47:25Z",
+ "built_utc": "2026-12-07T21:02:40Z",
  "nodes": [
   {
    "id": "weather",
@@ -39,8 +39,8 @@
     "at": "2026-12-07T04:19:43Z",
     "head": "c4bbc921a550"
    },
-   "beat": "2026-12-07T04:19:45Z",
-   "touched": "2026-12-07T04:19:45Z"
+   "beat": "2026-12-07T20:58:16Z",
+   "touched": "2026-12-07T20:58:16Z"
   },
   {
    "id": "co2",
@@ -78,8 +78,8 @@
     "at": "2026-12-07T04:29:28Z",
     "head": "20012de2f015"
    },
-   "beat": "2026-12-07T04:29:30Z",
-   "touched": "2026-12-07T04:29:30Z"
+   "beat": "2026-12-07T20:58:48Z",
+   "touched": "2026-12-07T20:58:48Z"
   },
   {
    "id": "prices",
@@ -336,6 +336,20 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-07T20:58:48Z",
+   "node": "co2",
+   "kind": "check",
+   "text": "Watchdog: anchor and chain checked",
+   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/47917550813"
+  },
+  {
+   "t": "2026-12-07T20:58:16Z",
+   "node": "weather",
+   "kind": "check",
+   "text": "Watchdog: anchor, chain and code version checked",
+   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/47917443746"
+  },
   {
    "t": "2026-12-07T17:36:22Z",
    "node": "experts",
@@ -951,20 +965,6 @@
    "kind": "check",
    "text": "Published reports compared byte for byte with the live files",
    "url": "https://github.com/kvantixtech/kvantix-reports/actions/runs/45851801843"
-  },
-  {
-   "t": "2026-11-26T15:25:26Z",
-   "node": "tools",
-   "kind": "check",
-   "text": "Served sealing script compared byte for byte with the code",
-   "url": "https://github.com/kvantixtech/lock-your-prediction/actions/runs/45848919505"
-  },
-  {
-   "t": "2026-11-26T14:30:20Z",
-   "node": "prices",
-   "kind": "seal",
-   "text": "Day 58 sealed: 116 price-list checks locked, chain intact",
-   "url": "https://github.com/kvantixtech/energy-price-archive/commit/64f0b6fb332507199d6a886a82e349a9cb38394e"
   }
  ]
 }
