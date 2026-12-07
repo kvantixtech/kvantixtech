@@ -19,7 +19,7 @@ Every investigation, as of its latest public trace. This block is rewritten by [
 |---|---|---|---|---|
 | [Weather forecasts](https://kvantix.tech/playground/weather/) | 🟢 Collecting | 7 Dec 04:19 UTC | 5,648 forecast downloads locked · 71 days running | First scoreboard, marked preliminary, ≈ 28 Oct |
 | [Energinet's CO₂ forecast](https://kvantix.tech/playground/energy/) | 🟢 Collecting | 7 Dec 04:29 UTC | 1,837 CO₂ forecasts locked · 69 days running | First green-hour tally, marked preliminary, ≈ 30 Oct |
-| [Electricity price list](https://kvantix.tech/playground/energy/) | 🟢 Collecting | 6 Dec 22:20 UTC | 136 price-list checks locked · 68 days running | – |
+| [Electricity price list](https://kvantix.tech/playground/energy/) | 🟢 Collecting | 7 Dec 14:29 UTC | 138 price-list checks locked · 69 days running | – |
 | [Energinet's wind and solar forecasts](https://kvantix.tech/playground/energy/#kvx-en-wind) | ⚪ Watching | – | 2019–2026 scored · results published 15 October | – |
 | [Offshore wind and coastal rain](https://kvantix.tech/playground/wind-rain/) | 🟡 Working | – | 35 of 35 ERA5 years in · 5 of 8 steps done | – |
 | [Economic forecasts](https://kvantix.tech/playground/experts/) | ⚪ Watching | 4 Dec 15:03 UTC | 60 forecasts scored · outcomes from Statistics Denmark | New edition with the 2026 outcomes, 2 Mar 2027 |
@@ -29,12 +29,12 @@ Every investigation, as of its latest public trace. This block is rewritten by [
 
 **Latest traces**
 
+- 7 Dec 14:29 UTC · Price list · [Day 69 sealed: 138 price-list checks locked, chain intact](https://github.com/kvantixtech/energy-price-archive/commit/dfd2aba4419bdeacab5ec356706d2f4f267e6520)
 - 7 Dec 04:29 UTC · CO₂ forecast · [Day 69 sealed: 1,837 CO₂ forecasts locked, chain intact](https://github.com/kvantixtech/energinet-forecasts/commit/f1f684df95d7b252a4e64c7d159b6b0a32e73345)
 - 7 Dec 04:19 UTC · Weather · [Day 71 sealed: 5,648 forecast downloads locked, chain intact](https://github.com/kvantixtech/weather-forecast-test/commit/eae8f2a6f1ab3111316fc5fabc3b1dd6e2a6a591)
 - 6 Dec 22:20 UTC · Price list · [Watchdog: anchor and chain checked](https://github.com/kvantixtech/energy-price-archive/actions/runs/47709465338)
 - 6 Dec 16:34 UTC · CO₂ forecast · [Watchdog: anchor and chain checked](https://github.com/kvantixtech/energinet-forecasts/actions/runs/47673811511)
 - 6 Dec 16:33 UTC · Weather · [Watchdog: anchor, chain and code version checked](https://github.com/kvantixtech/weather-forecast-test/actions/runs/47673726795)
-- 6 Dec 15:57 UTC · Wastewater · [Monthly check: sources downloaded again and compared](https://github.com/kvantixtech/wastewater-denmark/actions/runs/47669956704)
 <!-- pulse:end -->
 
 ## Repositories
