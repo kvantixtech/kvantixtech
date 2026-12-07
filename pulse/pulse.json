@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-07T17:32:30Z",
+ "built_utc": "2026-12-07T17:47:25Z",
  "nodes": [
   {
    "id": "weather",
@@ -199,8 +199,8 @@
      "outcomes from Statistics Denmark"
     ]
    ],
-   "beat": "2026-12-04T15:03:42Z",
-   "touched": "2026-12-04T15:03:42Z"
+   "beat": "2026-12-07T17:36:22Z",
+   "touched": "2026-12-07T17:36:22Z"
   },
   {
    "id": "wastewater",
@@ -336,6 +336,13 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-07T17:36:22Z",
+   "node": "experts",
+   "kind": "check",
+   "text": "Live page compared with the repository",
+   "url": "https://github.com/kvantixtech/expert-forecasts/actions/runs/47880729524"
+  },
   {
    "t": "2026-12-07T17:29:20Z",
    "node": "tools",
@@ -958,13 +965,6 @@
    "kind": "seal",
    "text": "Day 58 sealed: 116 price-list checks locked, chain intact",
    "url": "https://github.com/kvantixtech/energy-price-archive/commit/64f0b6fb332507199d6a886a82e349a9cb38394e"
-  },
-  {
-   "t": "2026-11-26T04:27:15Z",
-   "node": "co2",
-   "kind": "seal",
-   "text": "Day 58 sealed: 1,540 CO₂ forecasts locked, chain intact",
-   "url": "https://github.com/kvantixtech/energinet-forecasts/commit/7cec77ba4a1a3a00d5b11cad7eea7855a8ecc9bf"
   }
  ]
 }
