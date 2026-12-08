@@ -17,8 +17,8 @@ Every investigation, as of its latest public trace. This block is rewritten by [
 
 | Investigation | State | Last heartbeat | Where it stands | Next |
 |---|---|---|---|---|
-| [Weather forecasts](https://kvantix.tech/playground/weather/) | 🟢 Collecting | 8 Dec 04:21 UTC | 5,726 forecast downloads locked · 72 days running | First scoreboard, marked preliminary, ≈ 28 Oct |
-| [Energinet's CO₂ forecast](https://kvantix.tech/playground/energy/) | 🟢 Collecting | 8 Dec 04:29 UTC | 1,864 CO₂ forecasts locked · 70 days running | First green-hour tally, marked preliminary, ≈ 30 Oct |
+| [Weather forecasts](https://kvantix.tech/playground/weather/) | 🟢 Collecting | 8 Dec 19:42 UTC | 5,726 forecast downloads locked · 72 days running | First scoreboard, marked preliminary, ≈ 28 Oct |
+| [Energinet's CO₂ forecast](https://kvantix.tech/playground/energy/) | 🟢 Collecting | 8 Dec 19:44 UTC | 1,864 CO₂ forecasts locked · 70 days running | First green-hour tally, marked preliminary, ≈ 30 Oct |
 | [Electricity price list](https://kvantix.tech/playground/energy/) | 🟢 Collecting | 8 Dec 14:30 UTC | 140 price-list checks locked · 70 days running | – |
 | [Energinet's wind and solar forecasts](https://kvantix.tech/playground/energy/#kvx-en-wind) | ⚪ Watching | – | 2019–2026 scored · results published 15 October | – |
 | [Offshore wind and coastal rain](https://kvantix.tech/playground/wind-rain/) | 🟡 Working | – | 35 of 35 ERA5 years in · 5 of 8 steps done | – |
@@ -29,12 +29,12 @@ Every investigation, as of its latest public trace. This block is rewritten by [
 
 **Latest traces**
 
+- 8 Dec 19:44 UTC · CO₂ forecast · [Watchdog: anchor and chain checked](https://github.com/kvantixtech/energinet-forecasts/actions/runs/48145510323)
+- 8 Dec 19:42 UTC · Weather · [Watchdog: anchor, chain and code version checked](https://github.com/kvantixtech/weather-forecast-test/actions/runs/48145290624)
 - 8 Dec 17:07 UTC · Tools · [Published reports compared byte for byte with the live files](https://github.com/kvantixtech/kvantix-reports/actions/runs/48114319531)
 - 8 Dec 16:51 UTC · Tools · [Served sealing script compared byte for byte with the code](https://github.com/kvantixtech/lock-your-prediction/actions/runs/48111015101)
 - 8 Dec 14:30 UTC · Price list · [Day 70 sealed: 140 price-list checks locked, chain intact](https://github.com/kvantixtech/energy-price-archive/commit/d488cb400c45e1d6822215df45276680a59786b2)
 - 8 Dec 04:29 UTC · CO₂ forecast · [Day 70 sealed: 1,864 CO₂ forecasts locked, chain intact](https://github.com/kvantixtech/energinet-forecasts/commit/eaf2791e583e95de53711d6e054a9afbce39304e)
-- 8 Dec 04:21 UTC · Weather · [Day 72 sealed: 5,726 forecast downloads locked, chain intact](https://github.com/kvantixtech/weather-forecast-test/commit/231908a65b74238ab5a196033580c58a58386622)
-- 8 Dec 04:16 UTC · Price list · [Watchdog alarm: see the run](https://github.com/kvantixtech/energy-price-archive/actions/runs/47985262975)
 <!-- pulse:end -->
 
 ## Repositories
