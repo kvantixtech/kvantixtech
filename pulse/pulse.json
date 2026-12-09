@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-08T19:47:36Z",
+ "built_utc": "2026-12-09T01:17:07Z",
  "nodes": [
   {
    "id": "weather",
@@ -113,8 +113,8 @@
     "at": "2026-12-08T14:30:14Z",
     "head": "a71a1946b455"
    },
-   "beat": "2026-12-08T14:30:15Z",
-   "touched": "2026-12-08T14:30:15Z"
+   "beat": "2026-12-09T01:16:16Z",
+   "touched": "2026-12-09T01:16:16Z"
   },
   {
    "id": "windgrid",
@@ -336,6 +336,13 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-09T01:16:16Z",
+   "node": "prices",
+   "kind": "alarm",
+   "text": "Watchdog alarm: see the run",
+   "url": "https://github.com/kvantixtech/energy-price-archive/actions/runs/48203348959"
+  },
   {
    "t": "2026-12-08T19:44:07Z",
    "node": "co2",
@@ -958,13 +965,6 @@
    "kind": "check",
    "text": "Watchdog: anchor, chain and code version checked",
    "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/46043306927"
-  },
-  {
-   "t": "2026-11-27T15:31:37Z",
-   "node": "tools",
-   "kind": "check",
-   "text": "Published reports compared byte for byte with the live files",
-   "url": "https://github.com/kvantixtech/kvantix-reports/actions/runs/46025668733"
   }
  ]
 }
