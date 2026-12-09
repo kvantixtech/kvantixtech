@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-09T04:32:48Z",
+ "built_utc": "2026-12-09T14:32:49Z",
  "nodes": [
   {
    "id": "weather",
@@ -96,11 +96,11 @@
    "chain_ok": true,
    "counters": [
     [
-     "140",
+     "142",
      "price-list checks locked"
     ],
     [
-     "70",
+     "71",
      "days running"
     ]
    ],
@@ -109,12 +109,12 @@
     "unit": "price-list checks a day"
    },
    "anchor": {
-    "date": "2026-12-08",
-    "at": "2026-12-08T14:30:14Z",
-    "head": "a71a1946b455"
+    "date": "2026-12-09",
+    "at": "2026-12-09T14:28:29Z",
+    "head": "4945748b77cd"
    },
-   "beat": "2026-12-09T01:16:16Z",
-   "touched": "2026-12-09T01:16:16Z"
+   "beat": "2026-12-09T14:28:31Z",
+   "touched": "2026-12-09T14:28:31Z"
   },
   {
    "id": "windgrid",
@@ -336,6 +336,13 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-09T14:28:31Z",
+   "node": "prices",
+   "kind": "seal",
+   "text": "Day 71 sealed: 142 price-list checks locked, chain intact",
+   "url": "https://github.com/kvantixtech/energy-price-archive/commit/4e62bbba3a710fdf1c807ac16aca55cd4a288efd"
+  },
   {
    "t": "2026-12-09T04:31:03Z",
    "node": "co2",
@@ -958,13 +965,6 @@
    "kind": "seal",
    "text": "Day 62 sealed: 4,946 forecast downloads locked, chain intact",
    "url": "https://github.com/kvantixtech/weather-forecast-test/commit/ce9e35fcb8d31f52b0155c3fec9be9f890a21127"
-  },
-  {
-   "t": "2026-11-27T23:23:14Z",
-   "node": "prices",
-   "kind": "check",
-   "text": "Watchdog: anchor and chain checked",
-   "url": "https://github.com/kvantixtech/energy-price-archive/actions/runs/46082196755"
   }
  ]
 }
