@@ -25,16 +25,16 @@ Every investigation, as of its latest public trace. This block is rewritten by [
 | [Economic forecasts](https://kvantix.tech/playground/experts/) | ⚪ Watching | 7 Dec 17:36 UTC | 60 forecasts scored · outcomes from Statistics Denmark | New edition with the 2026 outcomes, 2 Mar 2027 |
 | [Denmark's wastewater](https://kvantix.tech/playground/wastewater/) | ⚪ Watching | 6 Dec 15:57 UTC | 98 municipalities and Christiansø · sources checked again every month | Next monthly check against the sources, 6 Jan 2027 |
 | [Nitrogen sources](https://kvantix.tech/playground/nitrogen/) | 💤 Resting | – | Inconclusive reading · 46 stations | – |
-| [Tools in your browser](https://kvantix.tech/playground/#kvx-pg-tools) | ⚪ Watching | 11 Dec 22:20 UTC | 3 tools · nothing you type is stored | – |
+| [Tools in your browser](https://kvantix.tech/playground/#kvx-pg-tools) | ⚪ Watching | 12 Dec 20:59 UTC | 3 tools · nothing you type is stored | – |
 
 **Latest traces**
 
+- 12 Dec 20:59 UTC · Tools · [Published reports compared byte for byte with the live files](https://github.com/kvantixtech/kvantix-reports/actions/runs/49025554919)
+- 12 Dec 20:50 UTC · Tools · [Served sealing script compared byte for byte with the code](https://github.com/kvantixtech/lock-your-prediction/actions/runs/49024697341)
 - 12 Dec 14:31 UTC · Price list · [Day 74 sealed: 148 price-list checks locked, chain intact](https://github.com/kvantixtech/energy-price-archive/commit/104053c4fa38b97e580d0d931200d54ccf4c9d76)
 - 12 Dec 07:38 UTC · Price list · [Watchdog alarm: see the run](https://github.com/kvantixtech/energy-price-archive/actions/runs/48947955076)
 - 12 Dec 04:32 UTC · CO₂ forecast · [Day 74 sealed: 1,972 CO₂ forecasts locked, chain intact](https://github.com/kvantixtech/energinet-forecasts/commit/fcc0016a6518e1fefa0e2c55ec3f6acabee3458f)
 - 12 Dec 04:18 UTC · Weather · [Day 76 sealed: 6,038 forecast downloads locked, chain intact](https://github.com/kvantixtech/weather-forecast-test/commit/a26940b9a5d2d948b40a4e921ece10acdd77c89b)
-- 12 Dec 00:47 UTC · CO₂ forecast · [Watchdog alarm: see the run](https://github.com/kvantixtech/energinet-forecasts/actions/runs/48908261845)
-- 12 Dec 00:45 UTC · Weather · [Watchdog alarm: see the run](https://github.com/kvantixtech/weather-forecast-test/actions/runs/48908113089)
 <!-- pulse:end -->
 
 ## Repositories
