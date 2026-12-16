@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-15T14:32:18Z",
+ "built_utc": "2026-12-16T01:17:21Z",
  "nodes": [
   {
    "id": "weather",
@@ -171,7 +171,12 @@
     ]
    ],
    "step": "Upwind capacity for every gauge and day, and the 10 % bound",
-   "beat": null
+   "beat": null,
+   "active": {
+    "since": "2026-12-16T01:17:26Z",
+    "what": "Fetching the weather model (ERA5)",
+    "url": "https://github.com/kvantixtech/offshore-wind-rain/actions/runs/49691372943"
+   }
   },
   {
    "id": "experts",
