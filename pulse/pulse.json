@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-16T01:32:42Z",
+ "built_utc": "2026-12-16T03:17:12Z",
  "nodes": [
   {
    "id": "weather",
@@ -39,8 +39,8 @@
     "at": "2026-12-15T04:19:47Z",
     "head": "5e30b991fea8"
    },
-   "beat": "2026-12-15T04:19:49Z",
-   "touched": "2026-12-15T04:19:49Z"
+   "beat": "2026-12-16T03:06:23Z",
+   "touched": "2026-12-16T03:06:23Z"
   },
   {
    "id": "co2",
@@ -78,8 +78,8 @@
     "at": "2026-12-15T04:31:29Z",
     "head": "8bb6b0f2ddb8"
    },
-   "beat": "2026-12-15T04:31:31Z",
-   "touched": "2026-12-15T04:31:31Z"
+   "beat": "2026-12-16T03:08:28Z",
+   "touched": "2026-12-16T03:08:28Z"
   },
   {
    "id": "prices",
@@ -336,6 +336,20 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-16T03:08:28Z",
+   "node": "co2",
+   "kind": "alarm",
+   "text": "Watchdog alarm: see the run",
+   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/49707428010"
+  },
+  {
+   "t": "2026-12-16T03:06:23Z",
+   "node": "weather",
+   "kind": "alarm",
+   "text": "Watchdog alarm: see the run",
+   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/49707134266"
+  },
   {
    "t": "2026-12-16T01:29:36Z",
    "node": "tools",
@@ -951,20 +965,6 @@
    "kind": "seal",
    "text": "Day 69 sealed: 5,492 forecast downloads locked, chain intact",
    "url": "https://github.com/kvantixtech/weather-forecast-test/commit/abdd85a9bf45598abd27e8c7ccec96355f988bb8"
-  },
-  {
-   "t": "2026-12-04T22:26:47Z",
-   "node": "prices",
-   "kind": "check",
-   "text": "Watchdog: anchor and chain checked",
-   "url": "https://github.com/kvantixtech/energy-price-archive/actions/runs/47438176537"
-  },
-  {
-   "t": "2026-12-04T16:22:14Z",
-   "node": "co2",
-   "kind": "check",
-   "text": "Watchdog: anchor and chain checked",
-   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/47375123411"
   }
  ]
 }
