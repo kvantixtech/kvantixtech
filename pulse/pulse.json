@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-16T01:17:21Z",
+ "built_utc": "2026-12-16T01:32:42Z",
  "nodes": [
   {
    "id": "weather",
@@ -171,12 +171,7 @@
     ]
    ],
    "step": "Upwind capacity for every gauge and day, and the 10 % bound",
-   "beat": null,
-   "active": {
-    "since": "2026-12-16T01:17:26Z",
-    "what": "Fetching the weather model (ERA5)",
-    "url": "https://github.com/kvantixtech/offshore-wind-rain/actions/runs/49691372943"
-   }
+   "beat": null
   },
   {
    "id": "experts",
@@ -283,8 +278,8 @@
      "nothing you type is stored"
     ]
    ],
-   "beat": "2026-12-14T23:17:53Z",
-   "touched": "2026-12-14T23:17:53Z"
+   "beat": "2026-12-16T01:29:36Z",
+   "touched": "2026-12-16T01:29:36Z"
   }
  ],
  "edges": [
@@ -341,6 +336,20 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-16T01:29:36Z",
+   "node": "tools",
+   "kind": "check",
+   "text": "Published reports compared byte for byte with the live files",
+   "url": "https://github.com/kvantixtech/kvantix-reports/actions/runs/49693172723"
+  },
+  {
+   "t": "2026-12-16T01:19:34Z",
+   "node": "tools",
+   "kind": "check",
+   "text": "Served sealing script compared byte for byte with the code",
+   "url": "https://github.com/kvantixtech/lock-your-prediction/actions/runs/49691676734"
+  },
   {
    "t": "2026-12-15T14:30:02Z",
    "node": "prices",
@@ -956,20 +965,6 @@
    "kind": "check",
    "text": "Watchdog: anchor and chain checked",
    "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/47375123411"
-  },
-  {
-   "t": "2026-12-04T16:20:37Z",
-   "node": "weather",
-   "kind": "check",
-   "text": "Watchdog: anchor, chain and code version checked",
-   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/47374814737"
-  },
-  {
-   "t": "2026-12-04T15:03:42Z",
-   "node": "experts",
-   "kind": "check",
-   "text": "Outcomes compared again with Statistics Denmark (monthly drift check)",
-   "url": "https://github.com/kvantixtech/expert-forecasts/commit/fa3cba95dd10c09cb8ce0186ca6deb4969a388f7"
   }
  ]
 }
