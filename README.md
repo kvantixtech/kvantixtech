@@ -25,16 +25,16 @@ Every investigation, as of its latest public trace. This block is rewritten by [
 | [Economic forecasts](https://kvantix.tech/playground/experts/) | ⚪ Watching | 14 Dec 23:32 UTC | 60 forecasts scored · outcomes from Statistics Denmark | New edition with the 2026 outcomes, 2 Mar 2027 |
 | [Denmark's wastewater](https://kvantix.tech/playground/wastewater/) | ⚪ Watching | 6 Dec 15:57 UTC | 98 municipalities and Christiansø · sources checked again every month | Next monthly check against the sources, 6 Jan 2027 |
 | [Nitrogen sources](https://kvantix.tech/playground/nitrogen/) | 💤 Resting | – | Inconclusive reading · 46 stations | – |
-| [Tools in your browser](https://kvantix.tech/playground/#kvx-pg-tools) | ⚪ Watching | 16 Dec 01:29 UTC | 3 tools · nothing you type is stored | – |
+| [Tools in your browser](https://kvantix.tech/playground/#kvx-pg-tools) | ⚪ Watching | 16 Dec 16:04 UTC | 3 tools · nothing you type is stored | – |
 
 **Latest traces**
 
+- 16 Dec 16:04 UTC · Tools · [Served sealing script compared byte for byte with the code](https://github.com/kvantixtech/lock-your-prediction/actions/runs/49840994249)
 - 16 Dec 14:30 UTC · Price list · [Day 78 sealed: 156 price-list checks locked, chain intact](https://github.com/kvantixtech/energy-price-archive/commit/3b2ad595bbbb53ecbd345ed73d71a1be7f7bfbe9)
 - 16 Dec 07:21 UTC · Price list · [Watchdog alarm: see the run](https://github.com/kvantixtech/energy-price-archive/actions/runs/49742988686)
 - 16 Dec 04:27 UTC · CO₂ forecast · [Day 78 sealed: 2,080 CO₂ forecasts locked, chain intact](https://github.com/kvantixtech/energinet-forecasts/commit/f4be67bc06ba11ecd7be57d29c7f29d2b6ed60ec)
 - 16 Dec 04:21 UTC · Weather · [Day 80 sealed: 6,351 forecast downloads locked, chain intact](https://github.com/kvantixtech/weather-forecast-test/commit/2cbf1c0c4393e217386cd6fb25b41786e59b9673)
 - 16 Dec 03:08 UTC · CO₂ forecast · [Watchdog alarm: see the run](https://github.com/kvantixtech/energinet-forecasts/actions/runs/49707428010)
-- 16 Dec 03:06 UTC · Weather · [Watchdog alarm: see the run](https://github.com/kvantixtech/weather-forecast-test/actions/runs/49707134266)
 <!-- pulse:end -->
 
 ## Repositories
