@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-19T11:02:45Z",
+ "built_utc": "2026-12-19T13:32:17Z",
  "nodes": [
   {
    "id": "weather",
@@ -39,8 +39,8 @@
     "at": "2026-12-19T04:17:04Z",
     "head": "a48d8aae9041"
    },
-   "beat": "2026-12-19T04:17:05Z",
-   "touched": "2026-12-19T04:17:05Z"
+   "beat": "2026-12-19T13:30:37Z",
+   "touched": "2026-12-19T13:30:37Z"
   },
   {
    "id": "co2",
@@ -78,8 +78,8 @@
     "at": "2026-12-19T04:28:14Z",
     "head": "a22e2027df83"
    },
-   "beat": "2026-12-19T04:28:15Z",
-   "touched": "2026-12-19T04:28:15Z"
+   "beat": "2026-12-19T13:32:13Z",
+   "touched": "2026-12-19T13:32:13Z"
   },
   {
    "id": "prices",
@@ -336,6 +336,20 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-19T13:32:13Z",
+   "node": "co2",
+   "kind": "check",
+   "text": "Watchdog: anchor and chain checked",
+   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/50493472011"
+  },
+  {
+   "t": "2026-12-19T13:30:37Z",
+   "node": "weather",
+   "kind": "check",
+   "text": "Watchdog: anchor, chain and code version checked",
+   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/50493308903"
+  },
   {
    "t": "2026-12-19T10:58:10Z",
    "node": "tools",
@@ -951,20 +965,6 @@
    "kind": "check",
    "text": "Watchdog: anchor, chain and code version checked",
    "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/48145290624"
-  },
-  {
-   "t": "2026-12-08T17:07:22Z",
-   "node": "tools",
-   "kind": "check",
-   "text": "Published reports compared byte for byte with the live files",
-   "url": "https://github.com/kvantixtech/kvantix-reports/actions/runs/48114319531"
-  },
-  {
-   "t": "2026-12-08T16:51:04Z",
-   "node": "tools",
-   "kind": "check",
-   "text": "Served sealing script compared byte for byte with the code",
-   "url": "https://github.com/kvantixtech/lock-your-prediction/actions/runs/48111015101"
   }
  ]
 }
