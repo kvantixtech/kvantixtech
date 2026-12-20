@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-20T04:17:44Z",
+ "built_utc": "2026-12-20T04:32:27Z",
  "nodes": [
   {
    "id": "weather",
@@ -61,11 +61,11 @@
    "chain_ok": true,
    "counters": [
     [
-     "2,161",
+     "2,188",
      "CO₂ forecasts locked"
     ],
     [
-     "81",
+     "82",
      "days running"
     ]
    ],
@@ -74,12 +74,12 @@
     "unit": "CO₂ forecasts a day"
    },
    "anchor": {
-    "date": "2026-12-19",
-    "at": "2026-12-19T04:28:14Z",
-    "head": "a22e2027df83"
+    "date": "2026-12-20",
+    "at": "2026-12-20T04:28:16Z",
+    "head": "268903e760a4"
    },
-   "beat": "2026-12-19T13:32:13Z",
-   "touched": "2026-12-19T13:32:13Z"
+   "beat": "2026-12-20T04:28:17Z",
+   "touched": "2026-12-20T04:28:17Z"
   },
   {
    "id": "prices",
@@ -336,6 +336,13 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-20T04:28:17Z",
+   "node": "co2",
+   "kind": "seal",
+   "text": "Day 82 sealed: 2,188 CO₂ forecasts locked, chain intact",
+   "url": "https://github.com/kvantixtech/energinet-forecasts/commit/95735038b2566f962a32d45a93b8f134c85ec382"
+  },
   {
    "t": "2026-12-20T04:17:39Z",
    "node": "weather",
@@ -958,13 +965,6 @@
    "kind": "seal",
    "text": "Day 71 sealed: 1,891 CO₂ forecasts locked, chain intact",
    "url": "https://github.com/kvantixtech/energinet-forecasts/commit/65a7e469d5adb3fe355bcf577224230216029cea"
-  },
-  {
-   "t": "2026-12-09T04:17:43Z",
-   "node": "weather",
-   "kind": "seal",
-   "text": "Day 73 sealed: 5,804 forecast downloads locked, chain intact",
-   "url": "https://github.com/kvantixtech/weather-forecast-test/commit/6c07ed36aec43fddddaae3f188e25759aa88aeea"
   }
  ]
 }
