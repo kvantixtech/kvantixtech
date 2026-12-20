@@ -17,7 +17,7 @@ Every investigation, as of its latest public trace. This block is rewritten by [
 
 | Investigation | State | Last heartbeat | Where it stands | Next |
 |---|---|---|---|---|
-| [Weather forecasts](https://kvantix.tech/playground/weather/) | 🟢 Collecting | 19 Dec 13:30 UTC | 6,589 forecast downloads locked · 83 days running | First scoreboard, marked preliminary, ≈ 28 Oct |
+| [Weather forecasts](https://kvantix.tech/playground/weather/) | 🟢 Collecting | 20 Dec 04:17 UTC | 6,667 forecast downloads locked · 84 days running | First scoreboard, marked preliminary, ≈ 28 Oct |
 | [Energinet's CO₂ forecast](https://kvantix.tech/playground/energy/) | 🟢 Collecting | 19 Dec 13:32 UTC | 2,161 CO₂ forecasts locked · 81 days running | First green-hour tally, marked preliminary, ≈ 30 Oct |
 | [Electricity price list](https://kvantix.tech/playground/energy/) | 🟢 Collecting | 19 Dec 19:04 UTC | 162 price-list checks locked · 81 days running | – |
 | [Energinet's wind and solar forecasts](https://kvantix.tech/playground/energy/#kvx-en-wind) | ⚪ Watching | – | 2019–2026 scored · results published 15 October | – |
@@ -29,12 +29,12 @@ Every investigation, as of its latest public trace. This block is rewritten by [
 
 **Latest traces**
 
+- 20 Dec 04:17 UTC · Weather · [Day 84 sealed: 6,667 forecast downloads locked, chain intact](https://github.com/kvantixtech/weather-forecast-test/commit/a8df9ca5a2ccf5abc5aec7a992affaa6bdf568b3)
 - 19 Dec 19:04 UTC · Price list · [Watchdog: anchor and chain checked](https://github.com/kvantixtech/energy-price-archive/actions/runs/50527357178)
 - 19 Dec 14:29 UTC · Price list · [Day 81 sealed: 162 price-list checks locked, chain intact](https://github.com/kvantixtech/energy-price-archive/commit/8b0592411e7c1cba6b48373bb4384d3e3eceb233)
 - 19 Dec 13:32 UTC · CO₂ forecast · [Watchdog: anchor and chain checked](https://github.com/kvantixtech/energinet-forecasts/actions/runs/50493472011)
 - 19 Dec 13:30 UTC · Weather · [Watchdog: anchor, chain and code version checked](https://github.com/kvantixtech/weather-forecast-test/actions/runs/50493308903)
 - 19 Dec 10:58 UTC · Tools · [Published reports compared byte for byte with the live files](https://github.com/kvantixtech/kvantix-reports/actions/runs/50478976825)
-- 19 Dec 10:50 UTC · Tools · [Served sealing script compared byte for byte with the code](https://github.com/kvantixtech/lock-your-prediction/actions/runs/50478340350)
 <!-- pulse:end -->
 
 ## Repositories
