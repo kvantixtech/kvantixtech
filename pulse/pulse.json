@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-20T14:32:45Z",
+ "built_utc": "2026-12-20T16:03:03Z",
  "nodes": [
   {
    "id": "weather",
@@ -229,8 +229,7 @@
      "sources checked again every month"
     ]
    ],
-   "beat": "2026-12-06T15:57:27Z",
-   "touched": "2026-12-06T15:57:27Z"
+   "beat": null
   },
   {
    "id": "nitrogen",
