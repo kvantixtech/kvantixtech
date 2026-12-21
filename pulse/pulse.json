@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-21T13:32:42Z",
+ "built_utc": "2026-12-21T13:47:49Z",
  "nodes": [
   {
    "id": "weather",
@@ -199,8 +199,8 @@
      "outcomes from Statistics Denmark"
     ]
    ],
-   "beat": "2026-12-14T23:32:22Z",
-   "touched": "2026-12-14T23:32:22Z"
+   "beat": "2026-12-21T13:35:22Z",
+   "touched": "2026-12-21T13:35:22Z"
   },
   {
    "id": "wastewater",
@@ -335,6 +335,13 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-21T13:35:22Z",
+   "node": "experts",
+   "kind": "check",
+   "text": "Live page compared with the repository",
+   "url": "https://github.com/kvantixtech/expert-forecasts/actions/runs/50812446766"
+  },
   {
    "t": "2026-12-21T13:28:42Z",
    "node": "tools",
@@ -957,13 +964,6 @@
    "kind": "check",
    "text": "Published reports compared byte for byte with the live files",
    "url": "https://github.com/kvantixtech/kvantix-reports/actions/runs/48649521639"
-  },
-  {
-   "t": "2026-12-10T20:58:20Z",
-   "node": "tools",
-   "kind": "check",
-   "text": "Served sealing script compared byte for byte with the code",
-   "url": "https://github.com/kvantixtech/lock-your-prediction/actions/runs/48645966801"
   }
  ]
 }
