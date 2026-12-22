@@ -25,16 +25,16 @@ Every investigation, as of its latest public trace. This block is rewritten by [
 | [Economic forecasts](https://kvantix.tech/playground/experts/) | ⚪ Watching | 21 Dec 13:35 UTC | 60 forecasts scored · outcomes from Statistics Denmark | New edition with the 2026 outcomes, 2 Mar 2027 |
 | [Denmark's wastewater](https://kvantix.tech/playground/wastewater/) | ⚪ Watching | – | 98 municipalities and Christiansø · sources checked again every month | Next monthly check against the sources, 6 Jan 2027 |
 | [Nitrogen sources](https://kvantix.tech/playground/nitrogen/) | 💤 Resting | – | Inconclusive reading · 46 stations | – |
-| [Tools in your browser](https://kvantix.tech/playground/#kvx-pg-tools) | ⚪ Watching | 21 Dec 13:28 UTC | 3 tools · nothing you type is stored | – |
+| [Tools in your browser](https://kvantix.tech/playground/#kvx-pg-tools) | ⚪ Watching | 22 Dec 12:47 UTC | 3 tools · nothing you type is stored | – |
 
 **Latest traces**
 
+- 22 Dec 12:47 UTC · Tools · [Served sealing script compared byte for byte with the code](https://github.com/kvantixtech/lock-your-prediction/actions/runs/51061200059)
 - 22 Dec 04:29 UTC · CO₂ forecast · [Day 84 sealed: 2,242 CO₂ forecasts locked, chain intact](https://github.com/kvantixtech/energinet-forecasts/commit/78b0ffb2b50d27c58445a16083e9ea54bb7d0d11)
 - 22 Dec 04:17 UTC · Weather · [Day 86 sealed: 6,823 forecast downloads locked, chain intact](https://github.com/kvantixtech/weather-forecast-test/commit/e94eba61e474f20c6259ecf4bad3a953ab440164)
 - 21 Dec 22:32 UTC · Price list · [Watchdog: anchor and chain checked](https://github.com/kvantixtech/energy-price-archive/actions/runs/50915216876)
 - 21 Dec 17:09 UTC · CO₂ forecast · [Watchdog: anchor and chain checked](https://github.com/kvantixtech/energinet-forecasts/actions/runs/50854488485)
 - 21 Dec 17:08 UTC · Weather · [Watchdog: anchor, chain and code version checked](https://github.com/kvantixtech/weather-forecast-test/actions/runs/50854171155)
-- 21 Dec 14:30 UTC · Price list · [Day 83 sealed: 166 price-list checks locked, chain intact](https://github.com/kvantixtech/energy-price-archive/commit/fa86d410f0e952d75a3788344068bad2929baa02)
 <!-- pulse:end -->
 
 ## Repositories
