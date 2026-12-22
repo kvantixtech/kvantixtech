@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-22T14:32:44Z",
+ "built_utc": "2026-12-22T15:17:37Z",
  "nodes": [
   {
    "id": "weather",
@@ -39,8 +39,8 @@
     "at": "2026-12-22T04:17:38Z",
     "head": "25a80b29de37"
    },
-   "beat": "2026-12-22T04:17:39Z",
-   "touched": "2026-12-22T04:17:39Z"
+   "beat": "2026-12-22T15:15:52Z",
+   "touched": "2026-12-22T15:15:52Z"
   },
   {
    "id": "co2",
@@ -78,8 +78,8 @@
     "at": "2026-12-22T04:29:18Z",
     "head": "0721fb3cf518"
    },
-   "beat": "2026-12-22T04:29:19Z",
-   "touched": "2026-12-22T04:29:19Z"
+   "beat": "2026-12-22T15:16:48Z",
+   "touched": "2026-12-22T15:16:48Z"
   },
   {
    "id": "prices",
@@ -335,6 +335,20 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-22T15:16:48Z",
+   "node": "co2",
+   "kind": "check",
+   "text": "Watchdog: anchor and chain checked",
+   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/51093215019"
+  },
+  {
+   "t": "2026-12-22T15:15:52Z",
+   "node": "weather",
+   "kind": "check",
+   "text": "Watchdog: anchor, chain and code version checked",
+   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/51093082823"
+  },
   {
    "t": "2026-12-22T14:29:48Z",
    "node": "prices",
@@ -950,20 +964,6 @@
    "kind": "seal",
    "text": "Day 76 sealed: 6,038 forecast downloads locked, chain intact",
    "url": "https://github.com/kvantixtech/weather-forecast-test/commit/a26940b9a5d2d948b40a4e921ece10acdd77c89b"
-  },
-  {
-   "t": "2026-12-12T00:47:08Z",
-   "node": "co2",
-   "kind": "alarm",
-   "text": "Watchdog alarm: see the run",
-   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/48908261845"
-  },
-  {
-   "t": "2026-12-12T00:45:50Z",
-   "node": "weather",
-   "kind": "alarm",
-   "text": "Watchdog alarm: see the run",
-   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/48908113089"
   }
  ]
 }
