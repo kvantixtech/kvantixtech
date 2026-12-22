@@ -17,7 +17,7 @@ Every investigation, as of its latest public trace. This block is rewritten by [
 
 | Investigation | State | Last heartbeat | Where it stands | Next |
 |---|---|---|---|---|
-| [Weather forecasts](https://kvantix.tech/playground/weather/) | 🟢 Collecting | 21 Dec 17:08 UTC | 6,745 forecast downloads locked · 85 days running | First scoreboard, marked preliminary, ≈ 28 Oct |
+| [Weather forecasts](https://kvantix.tech/playground/weather/) | 🟢 Collecting | 22 Dec 04:17 UTC | 6,823 forecast downloads locked · 86 days running | First scoreboard, marked preliminary, ≈ 28 Oct |
 | [Energinet's CO₂ forecast](https://kvantix.tech/playground/energy/) | 🟢 Collecting | 21 Dec 17:09 UTC | 2,215 CO₂ forecasts locked · 83 days running | First green-hour tally, marked preliminary, ≈ 30 Oct |
 | [Electricity price list](https://kvantix.tech/playground/energy/) | 🟢 Collecting | 21 Dec 22:32 UTC | 166 price-list checks locked · 83 days running | – |
 | [Energinet's wind and solar forecasts](https://kvantix.tech/playground/energy/#kvx-en-wind) | ⚪ Watching | – | 2019–2026 scored · results published 15 October | – |
@@ -29,12 +29,12 @@ Every investigation, as of its latest public trace. This block is rewritten by [
 
 **Latest traces**
 
+- 22 Dec 04:17 UTC · Weather · [Day 86 sealed: 6,823 forecast downloads locked, chain intact](https://github.com/kvantixtech/weather-forecast-test/commit/e94eba61e474f20c6259ecf4bad3a953ab440164)
 - 21 Dec 22:32 UTC · Price list · [Watchdog: anchor and chain checked](https://github.com/kvantixtech/energy-price-archive/actions/runs/50915216876)
 - 21 Dec 17:09 UTC · CO₂ forecast · [Watchdog: anchor and chain checked](https://github.com/kvantixtech/energinet-forecasts/actions/runs/50854488485)
 - 21 Dec 17:08 UTC · Weather · [Watchdog: anchor, chain and code version checked](https://github.com/kvantixtech/weather-forecast-test/actions/runs/50854171155)
 - 21 Dec 14:30 UTC · Price list · [Day 83 sealed: 166 price-list checks locked, chain intact](https://github.com/kvantixtech/energy-price-archive/commit/fa86d410f0e952d75a3788344068bad2929baa02)
 - 21 Dec 13:35 UTC · Experts · [Live page compared with the repository](https://github.com/kvantixtech/expert-forecasts/actions/runs/50812446766)
-- 21 Dec 13:28 UTC · Tools · [Published reports compared byte for byte with the live files](https://github.com/kvantixtech/kvantix-reports/actions/runs/50811220009)
 <!-- pulse:end -->
 
 ## Repositories
