@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-23T14:32:49Z",
+ "built_utc": "2026-12-23T15:17:29Z",
  "nodes": [
   {
    "id": "weather",
@@ -39,8 +39,8 @@
     "at": "2026-12-23T04:21:32Z",
     "head": "afe0c99aa529"
    },
-   "beat": "2026-12-23T04:21:34Z",
-   "touched": "2026-12-23T04:21:34Z"
+   "beat": "2026-12-23T15:07:40Z",
+   "touched": "2026-12-23T15:07:40Z"
   },
   {
    "id": "co2",
@@ -78,8 +78,8 @@
     "at": "2026-12-23T04:30:30Z",
     "head": "b3f67f1cf952"
    },
-   "beat": "2026-12-23T04:30:32Z",
-   "touched": "2026-12-23T04:30:32Z"
+   "beat": "2026-12-23T15:09:45Z",
+   "touched": "2026-12-23T15:09:45Z"
   },
   {
    "id": "prices",
@@ -335,6 +335,20 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-23T15:09:45Z",
+   "node": "co2",
+   "kind": "check",
+   "text": "Watchdog: anchor and chain checked",
+   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/51364886422"
+  },
+  {
+   "t": "2026-12-23T15:07:40Z",
+   "node": "weather",
+   "kind": "check",
+   "text": "Watchdog: anchor, chain and code version checked",
+   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/51364441355"
+  },
   {
    "t": "2026-12-23T14:29:48Z",
    "node": "prices",
@@ -950,20 +964,6 @@
    "kind": "seal",
    "text": "Day 77 sealed: 6,116 forecast downloads locked, chain intact",
    "url": "https://github.com/kvantixtech/weather-forecast-test/commit/1fcc3659b50be522e20f7e5a0b437d8ca41e7deb"
-  },
-  {
-   "t": "2026-12-12T23:20:12Z",
-   "node": "co2",
-   "kind": "check",
-   "text": "Watchdog: anchor and chain checked",
-   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/49039497040"
-  },
-  {
-   "t": "2026-12-12T23:19:17Z",
-   "node": "weather",
-   "kind": "check",
-   "text": "Watchdog: anchor, chain and code version checked",
-   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/49039413813"
   }
  ]
 }
