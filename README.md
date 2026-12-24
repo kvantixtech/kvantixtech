@@ -25,16 +25,16 @@ Every investigation, as of its latest public trace. This block is rewritten by [
 | [Economic forecasts](https://kvantix.tech/playground/experts/) | ⚪ Watching | 21 Dec 13:35 UTC | 60 forecasts scored · outcomes from Statistics Denmark | New edition with the 2026 outcomes, 2 Mar 2027 |
 | [Denmark's wastewater](https://kvantix.tech/playground/wastewater/) | ⚪ Watching | – | 98 municipalities and Christiansø · sources checked again every month | Next monthly check against the sources, 6 Jan 2027 |
 | [Nitrogen sources](https://kvantix.tech/playground/nitrogen/) | 💤 Resting | – | Inconclusive reading · 46 stations | – |
-| [Tools in your browser](https://kvantix.tech/playground/#kvx-pg-tools) | ⚪ Watching | 23 Dec 12:38 UTC | 3 tools · nothing you type is stored | – |
+| [Tools in your browser](https://kvantix.tech/playground/#kvx-pg-tools) | ⚪ Watching | 24 Dec 12:45 UTC | 3 tools · nothing you type is stored | – |
 
 **Latest traces**
 
+- 24 Dec 12:45 UTC · Tools · [Published reports compared byte for byte with the live files](https://github.com/kvantixtech/kvantix-reports/actions/runs/51587753355)
+- 24 Dec 12:35 UTC · Tools · [Served sealing script compared byte for byte with the code](https://github.com/kvantixtech/lock-your-prediction/actions/runs/51586100265)
 - 24 Dec 04:31 UTC · CO₂ forecast · [Day 86 sealed: 2,296 CO₂ forecasts locked, chain intact](https://github.com/kvantixtech/energinet-forecasts/commit/279e36a4559339699e792755159a9d4b455a1c31)
 - 24 Dec 04:18 UTC · Weather · [Day 88 sealed: 6,979 forecast downloads locked, chain intact](https://github.com/kvantixtech/weather-forecast-test/commit/69e544dd508ca038a1a8281b62efb10395cd65df)
 - 23 Dec 20:36 UTC · Price list · [Watchdog: anchor and chain checked](https://github.com/kvantixtech/energy-price-archive/actions/runs/51432392089)
 - 23 Dec 15:09 UTC · CO₂ forecast · [Watchdog: anchor and chain checked](https://github.com/kvantixtech/energinet-forecasts/actions/runs/51364886422)
-- 23 Dec 15:07 UTC · Weather · [Watchdog: anchor, chain and code version checked](https://github.com/kvantixtech/weather-forecast-test/actions/runs/51364441355)
-- 23 Dec 14:29 UTC · Price list · [Day 85 sealed: 170 price-list checks locked, chain intact](https://github.com/kvantixtech/energy-price-archive/commit/9fcbfa03b4f91e8ade2b5677b31bb34d7fc9b44b)
 <!-- pulse:end -->
 
 ## Repositories
