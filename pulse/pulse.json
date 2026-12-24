@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-24T14:32:27Z",
+ "built_utc": "2026-12-24T15:02:54Z",
  "nodes": [
   {
    "id": "weather",
@@ -40,7 +40,12 @@
     "head": "fbf4dcde50f3"
    },
    "beat": "2026-12-24T04:18:32Z",
-   "touched": "2026-12-24T04:18:32Z"
+   "touched": "2026-12-24T04:18:32Z",
+   "active": {
+    "since": "2026-12-24T15:02:44Z",
+    "what": "Running a check",
+    "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/51610500840"
+   }
   },
   {
    "id": "co2",
