@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-24T15:02:54Z",
+ "built_utc": "2026-12-24T15:17:59Z",
  "nodes": [
   {
    "id": "weather",
@@ -39,13 +39,8 @@
     "at": "2026-12-24T04:18:30Z",
     "head": "fbf4dcde50f3"
    },
-   "beat": "2026-12-24T04:18:32Z",
-   "touched": "2026-12-24T04:18:32Z",
-   "active": {
-    "since": "2026-12-24T15:02:44Z",
-    "what": "Running a check",
-    "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/51610500840"
-   }
+   "beat": "2026-12-24T15:02:57Z",
+   "touched": "2026-12-24T15:02:57Z"
   },
   {
    "id": "co2",
@@ -83,8 +78,8 @@
     "at": "2026-12-24T04:31:55Z",
     "head": "532c0f7da10e"
    },
-   "beat": "2026-12-24T04:31:57Z",
-   "touched": "2026-12-24T04:31:57Z"
+   "beat": "2026-12-24T15:04:49Z",
+   "touched": "2026-12-24T15:04:49Z"
   },
   {
    "id": "prices",
@@ -340,6 +335,20 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-24T15:04:49Z",
+   "node": "co2",
+   "kind": "check",
+   "text": "Watchdog: anchor and chain checked",
+   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/51610776338"
+  },
+  {
+   "t": "2026-12-24T15:02:57Z",
+   "node": "weather",
+   "kind": "check",
+   "text": "Watchdog: anchor, chain and code version checked",
+   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/51610500840"
+  },
   {
    "t": "2026-12-24T14:28:57Z",
    "node": "prices",
@@ -955,20 +964,6 @@
    "kind": "seal",
    "text": "Day 78 sealed: 6,194 forecast downloads locked, chain intact",
    "url": "https://github.com/kvantixtech/weather-forecast-test/commit/be68c6c3067d7db9bec0f100e871036759733644"
-  },
-  {
-   "t": "2026-12-13T23:05:00Z",
-   "node": "co2",
-   "kind": "check",
-   "text": "Watchdog: anchor and chain checked",
-   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/49176434655"
-  },
-  {
-   "t": "2026-12-13T23:03:33Z",
-   "node": "weather",
-   "kind": "check",
-   "text": "Watchdog: anchor, chain and code version checked",
-   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/49176281109"
   }
  ]
 }
