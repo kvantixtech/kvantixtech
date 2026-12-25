@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-25T14:32:38Z",
+ "built_utc": "2026-12-25T15:17:50Z",
  "nodes": [
   {
    "id": "weather",
@@ -39,8 +39,8 @@
     "at": "2026-12-25T04:22:01Z",
     "head": "f122636a86f2"
    },
-   "beat": "2026-12-25T04:22:02Z",
-   "touched": "2026-12-25T04:22:02Z"
+   "beat": "2026-12-25T15:05:39Z",
+   "touched": "2026-12-25T15:05:39Z"
   },
   {
    "id": "co2",
@@ -78,8 +78,8 @@
     "at": "2026-12-25T04:30:00Z",
     "head": "32641ca294da"
    },
-   "beat": "2026-12-25T04:30:02Z",
-   "touched": "2026-12-25T04:30:02Z"
+   "beat": "2026-12-25T15:08:10Z",
+   "touched": "2026-12-25T15:08:10Z"
   },
   {
    "id": "prices",
@@ -335,6 +335,20 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-25T15:08:10Z",
+   "node": "co2",
+   "kind": "check",
+   "text": "Watchdog: anchor and chain checked",
+   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/51804590994"
+  },
+  {
+   "t": "2026-12-25T15:05:39Z",
+   "node": "weather",
+   "kind": "check",
+   "text": "Watchdog: anchor, chain and code version checked",
+   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/51804283089"
+  },
   {
    "t": "2026-12-25T14:31:51Z",
    "node": "prices",
@@ -950,20 +964,6 @@
    "kind": "alarm",
    "text": "Watchdog alarm: see the run",
    "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/49459449632"
-  },
-  {
-   "t": "2026-12-15T03:59:21Z",
-   "node": "weather",
-   "kind": "alarm",
-   "text": "Watchdog alarm: see the run",
-   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/49459362248"
-  },
-  {
-   "t": "2026-12-14T23:32:22Z",
-   "node": "experts",
-   "kind": "check",
-   "text": "Live page compared with the repository",
-   "url": "https://github.com/kvantixtech/expert-forecasts/actions/runs/49420299547"
   }
  ]
 }
