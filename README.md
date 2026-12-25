@@ -25,16 +25,16 @@ Every investigation, as of its latest public trace. This block is rewritten by [
 | [Economic forecasts](https://kvantix.tech/playground/experts/) | ⚪ Watching | 21 Dec 13:35 UTC | 60 forecasts scored · outcomes from Statistics Denmark | New edition with the 2026 outcomes, 2 Mar 2027 |
 | [Denmark's wastewater](https://kvantix.tech/playground/wastewater/) | ⚪ Watching | – | 98 municipalities and Christiansø · sources checked again every month | Next monthly check against the sources, 6 Jan 2027 |
 | [Nitrogen sources](https://kvantix.tech/playground/nitrogen/) | 💤 Resting | – | Inconclusive reading · 46 stations | – |
-| [Tools in your browser](https://kvantix.tech/playground/#kvx-pg-tools) | ⚪ Watching | 25 Dec 12:21 UTC | 3 tools · nothing you type is stored | – |
+| [Tools in your browser](https://kvantix.tech/playground/#kvx-pg-tools) | ⚪ Watching | 25 Dec 12:33 UTC | 3 tools · nothing you type is stored | – |
 
 **Latest traces**
 
+- 25 Dec 12:33 UTC · Tools · [Published reports compared byte for byte with the live files](https://github.com/kvantixtech/kvantix-reports/actions/runs/51785719672)
 - 25 Dec 12:21 UTC · Tools · [Served sealing script compared byte for byte with the code](https://github.com/kvantixtech/lock-your-prediction/actions/runs/51784182137)
 - 25 Dec 04:30 UTC · CO₂ forecast · [Day 87 sealed: 2,323 CO₂ forecasts locked, chain intact](https://github.com/kvantixtech/energinet-forecasts/commit/07e3df3e3051f6bce7cda4841c28f7a764106448)
 - 25 Dec 04:22 UTC · Weather · [Day 89 sealed: 7,057 forecast downloads locked, chain intact](https://github.com/kvantixtech/weather-forecast-test/commit/b649b7aef058e450da22bbd9460a965c0dd129a9)
 - 24 Dec 20:35 UTC · Price list · [Watchdog: anchor and chain checked](https://github.com/kvantixtech/energy-price-archive/actions/runs/51662571234)
 - 24 Dec 15:04 UTC · CO₂ forecast · [Watchdog: anchor and chain checked](https://github.com/kvantixtech/energinet-forecasts/actions/runs/51610776338)
-- 24 Dec 15:02 UTC · Weather · [Watchdog: anchor, chain and code version checked](https://github.com/kvantixtech/weather-forecast-test/actions/runs/51610500840)
 <!-- pulse:end -->
 
 ## Repositories
