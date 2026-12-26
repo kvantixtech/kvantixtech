@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-26T12:02:38Z",
+ "built_utc": "2026-12-26T14:32:32Z",
  "nodes": [
   {
    "id": "weather",
@@ -39,8 +39,8 @@
     "at": "2026-12-26T04:17:52Z",
     "head": "af13369c3990"
    },
-   "beat": "2026-12-26T04:17:54Z",
-   "touched": "2026-12-26T04:17:54Z"
+   "beat": "2026-12-26T14:24:49Z",
+   "touched": "2026-12-26T14:24:49Z"
   },
   {
    "id": "co2",
@@ -78,8 +78,8 @@
     "at": "2026-12-26T04:29:52Z",
     "head": "4b730d1efbad"
    },
-   "beat": "2026-12-26T04:29:54Z",
-   "touched": "2026-12-26T04:29:54Z"
+   "beat": "2026-12-26T14:25:37Z",
+   "touched": "2026-12-26T14:25:37Z"
   },
   {
    "id": "prices",
@@ -96,11 +96,11 @@
    "chain_ok": true,
    "counters": [
     [
-     "174",
+     "176",
      "price-list checks locked"
     ],
     [
-     "87",
+     "88",
      "days running"
     ]
    ],
@@ -109,12 +109,12 @@
     "unit": "price-list checks a day"
    },
    "anchor": {
-    "date": "2026-12-25",
-    "at": "2026-12-25T14:31:50Z",
-    "head": "8d978297b0e4"
+    "date": "2026-12-26",
+    "at": "2026-12-26T14:31:46Z",
+    "head": "dade0ce4d642"
    },
-   "beat": "2026-12-25T20:30:14Z",
-   "touched": "2026-12-25T20:30:14Z"
+   "beat": "2026-12-26T14:31:47Z",
+   "touched": "2026-12-26T14:31:47Z"
   },
   {
    "id": "windgrid",
@@ -335,6 +335,27 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-26T14:31:47Z",
+   "node": "prices",
+   "kind": "seal",
+   "text": "Day 88 sealed: 176 price-list checks locked, chain intact",
+   "url": "https://github.com/kvantixtech/energy-price-archive/commit/9c4fb5ddf60156c4534e676854532cb5e031e82c"
+  },
+  {
+   "t": "2026-12-26T14:25:37Z",
+   "node": "co2",
+   "kind": "check",
+   "text": "Watchdog: anchor and chain checked",
+   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/51960899206"
+  },
+  {
+   "t": "2026-12-26T14:24:49Z",
+   "node": "weather",
+   "kind": "check",
+   "text": "Watchdog: anchor, chain and code version checked",
+   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/51960805389"
+  },
   {
    "t": "2026-12-26T11:54:13Z",
    "node": "tools",
@@ -943,27 +964,6 @@
    "kind": "alarm",
    "text": "Watchdog alarm: see the run",
    "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/49707428010"
-  },
-  {
-   "t": "2026-12-16T03:06:23Z",
-   "node": "weather",
-   "kind": "alarm",
-   "text": "Watchdog alarm: see the run",
-   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/49707134266"
-  },
-  {
-   "t": "2026-12-16T01:29:36Z",
-   "node": "tools",
-   "kind": "check",
-   "text": "Published reports compared byte for byte with the live files",
-   "url": "https://github.com/kvantixtech/kvantix-reports/actions/runs/49693172723"
-  },
-  {
-   "t": "2026-12-16T01:19:34Z",
-   "node": "tools",
-   "kind": "check",
-   "text": "Served sealing script compared byte for byte with the code",
-   "url": "https://github.com/kvantixtech/lock-your-prediction/actions/runs/49691676734"
   }
  ]
 }
