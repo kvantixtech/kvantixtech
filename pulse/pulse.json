@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-27T14:32:43Z",
+ "built_utc": "2026-12-27T14:47:14Z",
  "nodes": [
   {
    "id": "weather",
@@ -39,8 +39,8 @@
     "at": "2026-12-27T04:20:21Z",
     "head": "818037f6ab21"
    },
-   "beat": "2026-12-27T04:20:23Z",
-   "touched": "2026-12-27T04:20:23Z"
+   "beat": "2026-12-27T14:45:25Z",
+   "touched": "2026-12-27T14:45:25Z"
   },
   {
    "id": "co2",
@@ -78,8 +78,8 @@
     "at": "2026-12-27T04:28:51Z",
     "head": "0eaa1e1f4681"
    },
-   "beat": "2026-12-27T04:28:53Z",
-   "touched": "2026-12-27T04:28:53Z"
+   "beat": "2026-12-27T14:45:50Z",
+   "touched": "2026-12-27T14:45:50Z"
   },
   {
    "id": "prices",
@@ -335,6 +335,20 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-27T14:45:50Z",
+   "node": "co2",
+   "kind": "check",
+   "text": "Watchdog: anchor and chain checked",
+   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/52124937514"
+  },
+  {
+   "t": "2026-12-27T14:45:25Z",
+   "node": "weather",
+   "kind": "check",
+   "text": "Watchdog: anchor, chain and code version checked",
+   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/52124883080"
+  },
   {
    "t": "2026-12-27T14:29:47Z",
    "node": "prices",
@@ -950,20 +964,6 @@
    "kind": "check",
    "text": "Watchdog: anchor and chain checked",
    "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/49870368802"
-  },
-  {
-   "t": "2026-12-16T18:18:07Z",
-   "node": "weather",
-   "kind": "check",
-   "text": "Watchdog: anchor, chain and code version checked",
-   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/49869988451"
-  },
-  {
-   "t": "2026-12-16T16:17:05Z",
-   "node": "tools",
-   "kind": "check",
-   "text": "Published reports compared byte for byte with the live files",
-   "url": "https://github.com/kvantixtech/kvantix-reports/actions/runs/49843885596"
   }
  ]
 }
