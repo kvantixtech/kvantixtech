@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-28T14:47:30Z",
+ "built_utc": "2026-12-28T15:02:14Z",
  "nodes": [
   {
    "id": "weather",
@@ -199,8 +199,8 @@
      "outcomes from Statistics Denmark"
     ]
    ],
-   "beat": "2026-12-21T13:35:22Z",
-   "touched": "2026-12-21T13:35:22Z"
+   "beat": "2026-12-28T14:53:02Z",
+   "touched": "2026-12-28T14:53:02Z"
   },
   {
    "id": "wastewater",
@@ -335,6 +335,13 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-28T14:53:02Z",
+   "node": "experts",
+   "kind": "check",
+   "text": "Live page compared with the repository",
+   "url": "https://github.com/kvantixtech/expert-forecasts/actions/runs/52319650051"
+  },
   {
    "t": "2026-12-28T14:47:17Z",
    "node": "tools",
@@ -957,13 +964,6 @@
    "kind": "check",
    "text": "Watchdog: anchor, chain and code version checked",
    "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/50077050310"
-  },
-  {
-   "t": "2026-12-17T14:28:20Z",
-   "node": "prices",
-   "kind": "seal",
-   "text": "Day 79 sealed: 158 price-list checks locked, chain intact",
-   "url": "https://github.com/kvantixtech/energy-price-archive/commit/262a63820610f64be72ec49a7055ce9b3d5cdc4e"
   }
  ]
 }
