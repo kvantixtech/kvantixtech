@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2026-12-29T14:32:11Z",
+ "built_utc": "2026-12-29T16:02:55Z",
  "nodes": [
   {
    "id": "weather",
@@ -39,8 +39,8 @@
     "at": "2026-12-29T04:20:01Z",
     "head": "cfe8017f53de"
    },
-   "beat": "2026-12-29T04:20:03Z",
-   "touched": "2026-12-29T04:20:03Z"
+   "beat": "2026-12-29T15:55:42Z",
+   "touched": "2026-12-29T15:55:42Z"
   },
   {
    "id": "co2",
@@ -78,8 +78,8 @@
     "at": "2026-12-29T04:29:20Z",
     "head": "788bbb28c9c7"
    },
-   "beat": "2026-12-29T04:29:21Z",
-   "touched": "2026-12-29T04:29:21Z"
+   "beat": "2026-12-29T15:56:15Z",
+   "touched": "2026-12-29T15:56:15Z"
   },
   {
    "id": "prices",
@@ -335,6 +335,20 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-29T15:56:15Z",
+   "node": "co2",
+   "kind": "check",
+   "text": "Watchdog: anchor and chain checked",
+   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/52557764928"
+  },
+  {
+   "t": "2026-12-29T15:55:42Z",
+   "node": "weather",
+   "kind": "check",
+   "text": "Watchdog: anchor, chain and code version checked",
+   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/52557671462"
+  },
   {
    "t": "2026-12-29T14:29:35Z",
    "node": "prices",
@@ -950,20 +964,6 @@
    "kind": "seal",
    "text": "Day 83 sealed: 6,589 forecast downloads locked, chain intact",
    "url": "https://github.com/kvantixtech/weather-forecast-test/commit/eeee67c48236a09081bc332d38aad81dad78ac0c"
-  },
-  {
-   "t": "2026-12-18T19:42:00Z",
-   "node": "prices",
-   "kind": "check",
-   "text": "Watchdog: anchor and chain checked",
-   "url": "https://github.com/kvantixtech/energy-price-archive/actions/runs/50374065616"
-  },
-  {
-   "t": "2026-12-18T14:28:01Z",
-   "node": "prices",
-   "kind": "seal",
-   "text": "Day 80 sealed: 160 price-list checks locked, chain intact",
-   "url": "https://github.com/kvantixtech/energy-price-archive/commit/8be249934dc44e474cdfded5040d099d5d180969"
   }
  ]
 }
