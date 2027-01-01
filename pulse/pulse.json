@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Kvantix pulse: what each investigation is doing, from public commits, runs and status files. No results and no raw measurements. Built by tools/pulse.py in github.com/kvantixtech/kvantixtech.",
- "built_utc": "2027-01-01T14:32:18Z",
+ "built_utc": "2027-01-01T16:03:10Z",
  "nodes": [
   {
    "id": "weather",
@@ -39,8 +39,8 @@
     "at": "2027-01-01T04:17:27Z",
     "head": "63db433beab7"
    },
-   "beat": "2027-01-01T04:17:29Z",
-   "touched": "2027-01-01T04:17:29Z"
+   "beat": "2027-01-01T15:59:07Z",
+   "touched": "2027-01-01T15:59:07Z"
   },
   {
    "id": "co2",
@@ -78,8 +78,8 @@
     "at": "2027-01-01T04:29:57Z",
     "head": "ac312b7e0c0f"
    },
-   "beat": "2027-01-01T04:29:59Z",
-   "touched": "2027-01-01T04:29:59Z"
+   "beat": "2027-01-01T16:00:58Z",
+   "touched": "2027-01-01T16:00:58Z"
   },
   {
    "id": "prices",
@@ -335,6 +335,20 @@
   }
  ],
  "feed": [
+  {
+   "t": "2027-01-01T16:00:58Z",
+   "node": "co2",
+   "kind": "check",
+   "text": "Watchdog: anchor and chain checked",
+   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/53162643488"
+  },
+  {
+   "t": "2027-01-01T15:59:07Z",
+   "node": "weather",
+   "kind": "check",
+   "text": "Watchdog: anchor, chain and code version checked",
+   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/53162411656"
+  },
   {
    "t": "2027-01-01T14:27:43Z",
    "node": "prices",
@@ -950,20 +964,6 @@
    "kind": "check",
    "text": "Watchdog: anchor and chain checked",
    "url": "https://github.com/kvantixtech/energy-price-archive/actions/runs/50915216876"
-  },
-  {
-   "t": "2026-12-21T17:09:55Z",
-   "node": "co2",
-   "kind": "check",
-   "text": "Watchdog: anchor and chain checked",
-   "url": "https://github.com/kvantixtech/energinet-forecasts/actions/runs/50854488485"
-  },
-  {
-   "t": "2026-12-21T17:08:40Z",
-   "node": "weather",
-   "kind": "check",
-   "text": "Watchdog: anchor, chain and code version checked",
-   "url": "https://github.com/kvantixtech/weather-forecast-test/actions/runs/50854171155"
   }
  ]
 }
