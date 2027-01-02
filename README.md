@@ -17,7 +17,7 @@ Every investigation, as of its latest public trace. This block is rewritten by [
 
 | Investigation | State | Last heartbeat | Where it stands | Next |
 |---|---|---|---|---|
-| [Weather forecasts](https://kvantix.tech/playground/weather/) | 🟢 Collecting | 1 Jan 15:59 UTC | 7,604 forecast downloads locked · 96 days running | First scoreboard, marked preliminary, ≈ 28 Oct 2026 |
+| [Weather forecasts](https://kvantix.tech/playground/weather/) | 🟢 Collecting | 1 Jan 15:59 UTC | 7,682 forecast downloads locked · 97 days running | First scoreboard, marked preliminary, ≈ 28 Oct 2026 |
 | [Energinet's CO₂ forecast](https://kvantix.tech/playground/energy/) | 🟢 Collecting | 1 Jan 16:00 UTC | 2,512 CO₂ forecasts locked · 94 days running | First green-hour tally, marked preliminary, ≈ 30 Oct 2026 |
 | [Electricity price list](https://kvantix.tech/playground/energy/) | 🟢 Collecting | 1 Jan 21:40 UTC | 188 price-list checks locked · 94 days running | – |
 | [Energinet's wind and solar forecasts](https://kvantix.tech/playground/energy/#kvx-en-wind) | ⚪ Watching | – | 2019–2026 scored · results published 15 October | – |
